@@ -1,0 +1,23 @@
+.hero {
+  background: #f4f4f5;
+  padding: 2rem 1rem;
+  border-bottom: 1px solid #e4e4e7;
+}
+
+.inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.tagline {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0 0 0.5rem;
+  letter-spacing: -0.03em;
+}
+
+.description {
+  font-size: 1.125rem;
+  color: #52525b;
+  margin: 0;
+}

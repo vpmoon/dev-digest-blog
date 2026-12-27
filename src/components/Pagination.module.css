@@ -1,0 +1,32 @@
+.nav {
+  display: flex;
+  gap: 0.5rem;
+  margin: 2rem 0;
+  flex-wrap: wrap;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  height: 2rem;
+  padding: 0 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  color: #374151;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.link:hover {
+  background: #f3f4f6;
+  text-decoration: none;
+}
+
+/* Active page — aria-current="page" (AC-10, NFR-4) */
+.link[aria-current="page"] {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #fff;
+}
